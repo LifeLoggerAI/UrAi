@@ -1,43 +1,47 @@
-# URAI Genesis Founder Announcement
+# URAI Genesis Founder Introduction
+
+**Status: review-only draft.** This copy does not authorize a launch, deployment, automated-system activation, or private-memory writes.
 
 ## Short version
 
-URAI Genesis is now open in public demo form.
+Hello, I’m Adam Cohagen Clamp, Founder, Steward & System Architect of URAI Labs LLC.
 
-I’m building URAI as a private symbolic life interface — an orb companion, Life Map, Ground, Mirror, Passport, protected Shadow/Legacy gates, and user-controlled exports.
+I built UrAi to help people replay their lives, reflect on what matters, and keep control of their own story.
 
-The demo uses sample data so people can experience the world safely without exposing anyone’s private life.
-
-If you believe AI should help people reflect without making them feel watched, I’d love for you to try it and join the waitlist.
-
-## CTA
-
-* Try the demo
-* Join the waitlist
-* Send feedback
+URAI Genesis is a human-centered experience built around consent, accessibility, and evidence. The public demo uses disclosed sample material so people can explore without exposing anyone’s private life.
 
 ## Long version
 
-I’m Adam, the founder of URAI.
+I’m building UrAi because technology should help people understand their lives without making them feel watched, judged, or reduced to a profile.
 
-I’m building URAI because I believe AI should help people understand their lives without making them feel watched, judged, or reduced to a profile.
+URAI Genesis brings together reflective spaces such as Home, Life Map, Mirror, Passport, and other protected areas. The experience is designed so people remain in control: sensitive areas require permission, important actions require clear human authorization, and private memories are not part of the public demo.
 
-URAI Genesis is the first step: a private symbolic interface where your sky, Ground, Mirror, Companion, Passport, and Legacy are controlled by you.
+We are building carefully. That means documenting what has been tested, being honest about what still needs independent verification, and treating accessibility as a core requirement rather than a finishing touch.
 
-Passport is our permission system. Nothing sensitive opens unless you choose to open it. The public demo uses sample data to show how this feels before asking anyone to open sensitive layers.
+Public experiences use fictional or synthetic sample material. Private-memory writes remain disabled pending the required security, safety, and independent release checks.
 
-I’m looking for feedback on the core experience: does it feel clear, trustworthy, and meaningful?
+## What we stand for
 
-Your feedback will help shape the final polish, sound design, privacy review, and accessibility testing for the full launch.
+- Consent first
+- Human control and clear authorization
+- Accessibility by design
+- Evidence over hype
+- Respect for privacy, dignity, and real-world consequences
 
-This is just the beginning, and I’m excited to build it with you.
+## Feedback invitation
 
-## Demo safety language
+If you review the public demo, tell us whether it feels clear, trustworthy, meaningful, accessible, and emotionally safe. That feedback will help guide responsible refinement.
 
-The URAI Genesis public demo uses sample data only. It is designed so people can experience the symbolic world, companion flow, Life Map, Ground, Mirror, Passport, and protected gates without exposing anyone’s private life.
+## Public-demo safety language
 
-## Waitlist / feedback message
+The URAI Genesis public demo uses disclosed sample data only. It does not expose a visitor’s private life or authorize access to anyone else’s private information.
 
-Join the waitlist if you want early access to the full URAI Genesis experience.
+## CTA
 
-Send feedback if you can help us make the demo feel clearer, more trustworthy, more meaningful, more accessible, or more emotionally safe.
+- Review the public demo
+- Share feedback
+- Follow the project’s verified updates
+
+— Adam Cohagen Clamp
+Founder, Steward & System Architect
+URAI Labs LLC
