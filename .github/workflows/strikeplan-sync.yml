@@ -1,8 +1,7 @@
 name: Strike Plan Sync
 
+# PAUSED 2026-11-29: automatic trigger removed; manual dispatch retained for the human steward.
 on:
-  schedule:
-    - cron: '0 * * * *' # Hourly
   workflow_dispatch:
 
 jobs:
